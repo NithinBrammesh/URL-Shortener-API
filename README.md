@@ -40,7 +40,6 @@ url-shortener/
 ├── tests/
 │   └── test_urls.py
 │
-├── .env.example
 ├── .gitignore
 ├── docker-compose.yml
 ├── requirements.txt
@@ -240,8 +239,6 @@ Create a `.env` file in the project root:
 DATABASE_URL=postgresql://postgres:postgres@localhost:5432/url_shortener
 BASE_URL=http://localhost:8000
 ```
-
-An example configuration is provided in `.env.example`.
 
 ### 5. Start PostgreSQL
 
